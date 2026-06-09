@@ -1,0 +1,13 @@
+{
+  "name": "UART Line Grouper",
+  "apiVersion": "1.0.0",
+  "author": "Nathaniel Martin",
+  "version": "0.0.1",
+  "description": "An extension to group UART transactions by line",
+  "extensions": {
+    "UART Line Grouper": {
+      "type": "HighLevelAnalyzer",
+      "entryPoint": "HighLevelAnalyzer.Hla"
+    }
+  }
+}
